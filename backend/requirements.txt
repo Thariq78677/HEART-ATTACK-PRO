@@ -1,0 +1,8 @@
+Flask==3.0.3
+Flask-Cors==4.0.1
+python-dotenv==1.0.1
+supabase==2.5.1
+scikit-learn==1.4.2
+pandas==2.2.2
+numpy==1.26.4
+requests==2.31.0
